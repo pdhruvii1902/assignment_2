@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Dhruvi Patel", "department": "AI/ML", "salary": 45000, "email": "dhruvi.patel@foodchow.com" },
+  { "id": 2, "name": "Kevin Patel", "department": "Backend", "salary": 52000, "email": "kevin.patel@foodchow.com" },
+  { "id": 3, "name": "Astha Mehta", "department": "Frontend", "salary": 48000, "email": "astha.mehta@foodchow.com" },
+  { "id": 4, "name": "Yash Joshi", "department": "AI/ML", "salary": 50000, "email": "yash.joshi@foodchow.com" },
+  { "id": 5, "name": "Priya Desai", "department": "QA", "salary": 65000, "email": "priya.desai@foodchow.com" },
+  { "id": 6, "name": "Kruti Patel", "department": "DevOps", "salary": 44000, "email": "kruti.patel@foodchow.com" }
+]
